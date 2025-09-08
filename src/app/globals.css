@@ -1,0 +1,18 @@
+@import "~@flaticon/flaticon-uicons/css/all/all";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.fi.fi-sm {
+    font-size: 1rem;
+}
+
+.fi.fi-md {
+    font-size: 1.25rem;
+}
+
+.fi.fi-lg {
+    font-size: 1.75rem;
+}
+
+.fi.fi-xl {
+    font-size: 2.25rem;
+}

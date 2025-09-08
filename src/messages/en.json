@@ -1,0 +1,28 @@
+{
+    "users": {
+        "form": {
+            "title": {
+                "create": "Create User",
+                "edit": "Edit User"
+            },
+            "email": "Email",
+            "password": "Password",
+            "password.edit.helper": "Leave blank to keep current password",
+            "password.create.helper": "Minimum 6 characters",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "phone": "Phone Number",
+            "role": "Role",
+            "validation": {
+                "email": {
+                    "required": "Email is required",
+                    "invalid": "Please enter a valid email address"
+                },
+                "password": {
+                    "required": "Password is required for new users",
+                    "length": "Password must be at least 6 characters"
+                }
+            }
+        }
+    }
+}

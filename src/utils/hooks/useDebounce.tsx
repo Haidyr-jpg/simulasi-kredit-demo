@@ -1,0 +1,29 @@
+import { useRef } from 'react';
+import { useEffect, useState } from 'react';
+
+// Hook
+function useDebounce<T>(value: T, delay: number) {
+    // State and setters for debounced value
+    const handler = useRef<NodeJS.Timeout | null>(null);
+    const [debouncedValue, setDebouncedValue] = useState(value);
+    useEffect(
+        () => {
+            // Update debounced value after delay
+            handler.current = setTimeout(() => {
+                setDebouncedValue(value);
+            }, delay);
+            // Cancel the timeout if value changes (also on delay change or unmount)
+            // This is how we prevent debounced value from updating if value is changed ...
+            // .. within the delay period. Timeout gets cleared and restarted.
+            return () => {
+                if (handler.current !== null) {
+                    clearTimeout(handler.current);
+                }
+            };
+        },
+        [value, delay], // Only re-call effect if value or delay changes
+    );
+    return debouncedValue;
+}
+
+export default useDebounce;

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda Civic 2024 - Sedan Premium</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background-color: #ffffff;
+            font-weight: 400;
+        }
+
+        .header {
+            background: #ffffff;
+            color: #1a1a1a;
+            padding: 1rem 0;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .nav {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav a {
+            color: #6b7280;
+            text-decoration: none;
+            transition: color 0.2s ease;
+            font-weight: 500;
+        }
+
+        .nav a:hover {
+            color: #1a1a1a;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9fafb;
+            min-height: calc(100vh - 80px);
+        }
+
+        .product-hero {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e5e7eb;
+            margin-bottom: 3rem;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            padding: 3rem;
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: #10b981;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            letter-spacing: 0.025em;
+        }
+
+        .hero-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #111827;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .hero-info .subtitle {
+            color: #6b7280;
+            margin-bottom: 1.5rem;
+            font-size: 1.125rem;
+            font-weight: 400;
+        }
+
+        .price {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #111827;
+            margin: 1.5rem 0 0.5rem 0;
+            letter-spacing: -0.025em;
+        }
+
+        .price-note {
+            color: #6b7280;
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .btn {
+            padding: 0.875rem 1.75rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 44px;
+            letter-spacing: 0.025em;
+        }
+
+        .btn-primary {
+            background: #1f2937;
+            color: white;
+            border: 1px solid #1f2937;
+        }
+
+        .btn-primary:hover {
+            background: #111827;
+            border-color: #111827;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(31, 41, 55, 0.15);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #1f2937;
+            border: 1px solid #d1d5db;
+        }
+
+        .btn-outline:hover {
+            background: #f9fafb;
+            border-color: #9ca3af;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e5e7eb;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            opacity: 0.8;
+        }
+
+        .feature-card h3 {
+            color: #111827;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            font-size: 1.125rem;
+        }
+
+        .feature-card p {
+            color: #6b7280;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        .specs {
+            background: #ffffff;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e5e7eb;
+            margin: 3rem 0;
+        }
+
+        .specs h2 {
+            color: #111827;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem;
+            background: #f9fafb;
+            border-radius: 8px;
+            border-left: 3px solid #1f2937;
+            transition: all 0.2s ease;
+        }
+
+        .spec-item:hover {
+            background: #f3f4f6;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: #111827;
+            font-size: 0.875rem;
+        }
+
+        .spec-value {
+            color: #6b7280;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-content {
+            background-color: #ffffff;
+            margin: 2% auto;
+            padding: 0;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 1px solid #e5e7eb;
+            animation: modalAppear 0.3s ease-out;
+        }
+
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: translateY(-20px) scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .modal-header {
+            background: #ffffff;
+            color: #111827;
+            padding: 0.5rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .modal-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .close {
+            color: #6b7280;
+            font-size: 1.5rem;
+            font-weight: 400;
+            cursor: pointer;
+            transition: color 0.2s ease;
+            padding: 0.25rem;
+            border-radius: 4px;
+        }
+
+        .close:hover {
+            color: #111827;
+            background: #f3f4f6;
+        }
+
+        .modal-body {
+            padding: 0;
+            height: calc(100vh - 150px);
+        }
+
+        .widget-container {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .status {
+            padding: 1rem 1.5rem;
+            margin: 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            text-align: center;
+            font-size: 0.875rem;
+        }
+
+        .success {
+            background-color: #f0fdf4;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+        }
+
+        .error {
+            background-color: #fef2f2;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+        }
+
+        .info {
+            background-color: #f0f9ff;
+            color: #1e40af;
+            border: 1px solid #bfdbfe;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+
+            .hero-info h1 {
+                font-size: 2rem;
+            }
+
+            .price {
+                font-size: 1.875rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .modal-content {
+                width: 95%;
+                margin: 5% auto;
+                border-radius: 12px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .feature-card,
+            .specs {
+                padding: 2rem;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">Showroom - Star Motor Bandung</div>
+            <nav class="nav">
+                <a href="#home">Beranda</a>
+                <a href="#vehicles">Kendaraan</a>
+                <a href="#financing">Pembiayaan</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-hero">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="Honda Civic 2024">
+                    <div class="badge">✨ Terlaris</div>
+                </div>
+                <div class="hero-info">
+                    <h1>Honda Civic 2024</h1>
+                    <p class="subtitle">Sedan Premium • Turbocharged • CVT Otomatis</p>
+                    <div class="price">Rp 450.000.000</div>
+                    <p class="price-note">Harga mulai • Pembiayaan tersedia dengan bunga 0%</p>
+
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="openLoanModal()">
+                            Simulasi Kredit
+                        </button>
+                        <a href="#" class="btn btn-outline">
+                            Hubungi Dealer
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🔧</div>
+                <h3>Fitur Premium</h3>
+                <p>Honda Sensing Suite, lampu LED, pengisian daya nirkabel, dan sistem audio premium.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Mesin Turbo</h3>
+                <p>Mesin 1.5L VTEC Turbo menghasilkan 180 HP dengan konsumsi bahan bakar 13,6/17,8 km/l.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Keamanan Bintang 5</h3>
+                <p>IIHS Top Safety Pick dengan pencegahan tabrakan canggih dan lane keeping assist.</p>
+            </div>
+        </div>
+
+        <div class="specs">
+            <h2>Spesifikasi Kendaraan</h2>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <span class="spec-label">Mesin</span>
+                    <span class="spec-value">1.5L VTEC Turbo</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Tenaga</span>
+                    <span class="spec-value">180 HP</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Transmisi</span>
+                    <span class="spec-value">CVT Otomatis</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Konsumsi BBM</span>
+                    <span class="spec-value">13,6/17,8 km/l</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Kapasitas Penumpang</span>
+                    <span class="spec-value">5 Orang</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Tipe Penggerak</span>
+                    <span class="spec-value">Penggerak Roda Depan</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Garansi</span>
+                    <span class="spec-value">3 Tahun/36.000 km</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Harga Mulai</span>
+                    <span class="spec-value">Rp 450.000.000</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loan Simulation Modal -->
+    <div id="loanModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Simulasi Kredit - Honda Civic 2024</h2>
+                <span class="close" onclick="closeLoanModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="status" class="status info">
+                    Memuat kalkulator kredit...
+                </div>
+                <div id="credit-simulation-widget" class="widget-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Replace localhost:3000 with your actual domain -->
+    <script src="/api/embed/widget.js"></script>
+
+    <script>
+        let widget = null;
+        const statusDiv = document.getElementById('status');
+
+        function openLoanModal() {
+            const modal = document.getElementById('loanModal');
+            modal.style.display = 'block';
+
+            // Initialize widget when modal opens
+            if (!widget) {
+                statusDiv.className = 'status info';
+                statusDiv.textContent = 'Memuat kalkulator kredit...';
+
+                setTimeout(() => {
+                    widget = new CreditSimulationWidget({
+                        apiKey: '40ccc0e3-c69b-4160-989b-b008f0c807e6',
+                        containerId: 'credit-simulation-widget',
+                        width: '100%',
+                        height: '100%',
+                        theme: 'light',
+                        formType: 'used-vehicle',
+                        vehicleBrand: 'Honda',
+                        vehicleModel: 'Civic',
+                        price: '450000000',
+                        year: '2024',
+                        onLoad: function (data) {
+                            console.log('Widget loaded:', data);
+                            statusDiv.style.display = 'none';
+                        },
+                        onError: function (error) {
+                            console.error('Widget error:', error);
+                            statusDiv.className = 'status error';
+                            statusDiv.textContent = 'Gagal memuat kalkulator: ' + error;
+                        },
+                        onComplete: function (data) {
+                            console.log('Simulation completed:', data);
+                            statusDiv.className = 'status success';
+                            statusDiv.textContent = '✅ Simulasi kredit selesai! Silakan cek hasil di atas.';
+                            statusDiv.style.display = 'block';
+                        }
+                    });
+                }, 500);
+            } else {
+                statusDiv.style.display = 'none';
+            }
+        }
+
+        function closeLoanModal() {
+            const modal = document.getElementById('loanModal');
+            modal.style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('loanModal');
+            if (event.target === modal) {
+                closeLoanModal();
+            }
+        }
+
+        // Handle widget messages
+        window.addEventListener('message', function (event) {
+            if (event.origin !== 'http://localhost:3000') return;
+
+            console.log('Message from widget:', event.data);
+
+            switch (event.data.type) {
+                case 'STEP_CHANGE':
+                    console.log(`Langkah ${event.data.data.step} dari ${event.data.data.totalSteps}`);
+                    break;
+                case 'SIMULATION_COMPLETE':
+                    statusDiv.className = 'status success';
+                    statusDiv.textContent = '🎉 Selamat! Simulasi kredit Anda berhasil dihitung.';
+                    statusDiv.style.display = 'block';
+
+                    // Auto-scroll to show the result
+                    setTimeout(() => {
+                        statusDiv.scrollIntoView({ behavior: 'smooth' });
+                    }, 500);
+                    break;
+            }
+        });
+
+        // Add keyboard support for modal
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closeLoanModal();
+            }
+        });
+    </script>
+</body>
+
+</html>
