@@ -82,3 +82,7 @@ integrasi perhitungan dengan sistem lain:
 - agen punya multiple user, agen lain gak boleh punya nik user yang , selama tiga puluh hari
 
 --- 
+
+# Simulasi Kredit
+
+Coba-coba branch: feature/coba-coba ✨
