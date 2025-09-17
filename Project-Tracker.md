@@ -6,6 +6,7 @@
 
 **Date:** December 2024
 
+
 **Issue Identified:**
 - Error when accessing `/dashboard/products/new` path
 - Toast error: "Multiple calculation errors: Formula 'Monthly Payment (12m)' references missing variables: monthlyInterestRate"
